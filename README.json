@@ -112,7 +112,7 @@
                 "open_issues": 22,
                 "owner": "vinta",
                 "repo": "awesome-python",
-                "stars": 338413,
+                "stars": 338647,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -204,7 +204,7 @@
             "open_issues": 22,
             "owner": "vinta",
             "repo": "awesome-python",
-            "stars": 338413,
+            "stars": 338647,
             "topics": [
               "awesome",
               "awesome-list",
@@ -232,7 +232,7 @@
             "open_issues": 43,
             "owner": "josephmisiti",
             "repo": "awesome-machine-learning",
-            "stars": 74948,
+            "stars": 74955,
             "topics": []
           },
           "first_seen": "2026-08-28T16:52:00.067Z"
@@ -249,11 +249,11 @@
             "id": 21515044,
             "language": null,
             "license": "MIT",
-            "last_commit": "2026-12-01T19:20:07Z",
-            "open_issues": 2,
+            "last_commit": "2026-12-02T12:13:11Z",
+            "open_issues": 1,
             "owner": "academic",
             "repo": "awesome-datascience",
-            "stars": 30385,
+            "stars": 30386,
             "topics": [
               "analytics",
               "awesome-list",
@@ -282,10 +282,10 @@
             "language": null,
             "license": null,
             "last_commit": "2025-05-26T12:28:00Z",
-            "open_issues": 90,
+            "open_issues": 91,
             "owner": "ChristosChristofidis",
             "repo": "awesome-deep-learning",
-            "stars": 29250,
+            "stars": 29253,
             "topics": [
               "awesome",
               "awesome-list",
@@ -316,7 +316,7 @@
             "open_issues": 10,
             "owner": "keon",
             "repo": "awesome-nlp",
-            "stars": 19195,
+            "stars": 19198,
             "topics": [
               "awesome",
               "awesome-list",
@@ -371,7 +371,7 @@
             "id": 101582879,
             "language": null,
             "license": "CC-BY-SA-4.0",
-            "last_commit": "2026-12-01T12:22:36Z",
+            "last_commit": "2026-12-02T18:35:43Z",
             "open_issues": 19,
             "owner": "markusschanta",
             "repo": "awesome-jupyter",
@@ -680,7 +680,7 @@
             "language": null,
             "license": null,
             "last_commit": "2026-11-17T22:37:05Z",
-            "open_issues": 7,
+            "open_issues": 8,
             "owner": "napsternxg",
             "repo": "awesome-scholarly-data-analysis",
             "stars": 209,
@@ -738,7 +738,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T22:59:55.860Z",
+    "last_updated": "2026-12-03T04:10:52.940Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of awesome resources for Computational Social Science",
@@ -750,7 +750,7 @@
       "open_issues": 5,
       "owner": "gesiscss",
       "repo": "awesome-computational-social-science",
-      "stars": 968,
+      "stars": 969,
       "topics": [
         "awesome-list",
         "computational-social-science",
