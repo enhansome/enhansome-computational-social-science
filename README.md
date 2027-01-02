@@ -1,9 +1,9 @@
 # Awesome Computational Social Science with stars
 
-> An [awesome](https://github.com/sindresorhus/awesome) ⭐ 546,640 | 🐛 102 | 📅 2026-09-02 curated list of
+> An [awesome](https://github.com/sindresorhus/awesome) ⭐ 562,899 | 🐛 101 | 📅 2026-09-02 curated list of
 > resources for Computational Social Science.
 > Inspired by [Awesome Network
-> Analysis](https://github.com/briatte/awesome-network-analysis) ⭐ 4,161 | 🐛 23 | 🌐 R | 📅 2026-08-20 and others.
+> Analysis](https://github.com/briatte/awesome-network-analysis) ⭐ 4,175 | 🐛 29 | 🌐 R | 📅 2026-08-20 and others.
 
 The order of entries within categories is either alphabetically or
 chronologically.
@@ -160,6 +160,7 @@ chronologically.
 * [Master in Computational Social Science](https://www.uc3m.es/master/computational-social-science), Universidad Carlos III de Madrid, ESP
 * [Master of Contemporary Societies](https://www.helsinki.fi/en/degree-programmes/contemporary-societies-masters-programme), track on social data science, University of Helsinki, FIN
 * [MSc\&T “Data and Economics for Public Policy”](https://programmes.polytechnique.edu/en/master-all-msct-programs/data-and-economics-for-public-policy), Institut Polytechnique de Paris, FRA
+* [Master in Quantitative Sociology and Computational Social Science](https://www.ip-paris.fr/en/education/graduate-programs/masters-science/sociology-program), Institut Polytechnique de Paris, FRA
 * [Master in Data Science for Social Sciences](https://www.tse-fr.eu/master-data-science-social-sciences), Toulouse School of Economics, FRA
 * [MSc Applied Social Data Science](https://www.lse.ac.uk/Methodology/Study/MSc-Applied-Social-Data-Science), London School of Economics and Political Science, GBR
 * [MSc Data Analytics and Social Statistics (Online)](https://www.manchester.ac.uk/study/online-blended-learning/courses/data-analytics-and-social-statistics/), University of Manchester, GBR
@@ -411,16 +412,16 @@ chronologically.
 
 ### R
 
-* [Awesome R](https://github.com/qinwf/awesome-R) ⭐ 6,547 | 🐛 30 | 🌐 R | 📅 2025-09-18 for general resources in R
+* [Awesome R](https://github.com/qinwf/awesome-R) ⭐ 6,552 | 🐛 34 | 🌐 R | 📅 2025-09-18 for general resources in R
 
 ### Python
 
-* [Awesome Python](https://github.com/vinta/awesome-python) ⭐ 338,647 | 🐛 22 | 🌐 Python | 📅 2026-11-28 (other lists: [1](https://github.com/kirang89/pycrumbs) ⭐ 3,242 | 🐛 9 | 📅 2023-07-04, [2](https://github.com/svaksha/pythonidae) ⭐ 1,053 | 🐛 6 | 🌐 Julia | 📅 2023-07-04, [3](https://github.com/trekhleb/learn-python) ⭐ 18,645 | 🐛 44 | 🌐 Python | 📅 2026-04-06) for general resources in Python
+* [Awesome Python](https://github.com/vinta/awesome-python) ⭐ 344,212 | 🐛 23 | 🌐 Python | 📅 2027-01-02 (other lists: [1](https://github.com/kirang89/pycrumbs) ⭐ 3,241 | 🐛 9 | 📅 2023-07-04, [2](https://github.com/svaksha/pythonidae) ⭐ 1,062 | 🐛 6 | 🌐 Julia | 📅 2023-07-04, [3](https://github.com/trekhleb/learn-python) ⭐ 18,843 | 🐛 45 | 🌐 Python | 📅 2026-04-06) for general resources in Python
 
 ### Tutorials
 
-* [R Course Material for Communication Science](https://github.com/ccs-amsterdam/r-course-material) ⭐ 220 | 🐛 3 | 🌐 HTML | 📅 2026-09-16
-* [Introduction to Computational Social Science Methods with Python](https://github.com/gesiscss/css_methods_python) ⭐ 89 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2025-05-15
+* [R Course Material for Communication Science](https://github.com/ccs-amsterdam/r-course-material) ⭐ 219 | 🐛 3 | 🌐 HTML | 📅 2026-09-16
+* [Introduction to Computational Social Science Methods with Python](https://github.com/gesiscss/css_methods_python) ⭐ 146 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2025-05-15
 * [APIs for Social Scientists](https://bookdown.org/paul/apis_for_social_scientists/)
 * [Introduction to Computational Social Science in R](https://bookdown.org/markhoff/css/)
 * [Quanteda Tutorials for Quantitative Text Analysis in R](https://tutorials.quanteda.io)
@@ -437,25 +438,25 @@ chronologically.
 
 ## Relevant Awesome Lists
 
-* [Awesome Python](https://github.com/vinta/awesome-python) ⭐ 338,647 | 🐛 22 | 🌐 Python | 📅 2026-11-28 (other lists: [1](https://github.com/kirang89/pycrumbs) ⭐ 3,242 | 🐛 9 | 📅 2023-07-04, [2](https://github.com/svaksha/pythonidae) ⭐ 1,053 | 🐛 6 | 🌐 Julia | 📅 2023-07-04, [3](https://github.com/trekhleb/learn-python) ⭐ 18,645 | 🐛 44 | 🌐 Python | 📅 2026-04-06)
-* [Awesome Machine Learning](https://github.com/josephmisiti/awesome-machine-learning) ⭐ 74,955 | 🐛 43 | 🌐 Python | 📅 2026-11-30
-* [Awesome Data Science](https://github.com/academic/awesome-datascience) ⭐ 30,386 | 🐛 1 | 📅 2026-12-02
-* [Awesome Deep Learning](https://github.com/ChristosChristofidis/awesome-deep-learning) ⭐ 29,253 | 🐛 91 | 📅 2025-05-26
-* [Awesome NLP](https://github.com/keon/awesome-nlp) ⭐ 19,198 | 🐛 10 | 📅 2026-11-20 ([another one](https://github.com/edobashira/speech-language-processing) ⭐ 2,225 | 🐛 18 | 📅 2019-04-02)
-* [Awesome R](https://github.com/qinwf/awesome-R) ⭐ 6,547 | 🐛 30 | 🌐 R | 📅 2025-09-18
-* [Awesome Jupyter](https://github.com/markusschanta/awesome-jupyter) ⭐ 4,704 | 🐛 19 | 📅 2026-12-02
-* [Awesome Data Science with Python](https://github.com/r0f1/datascience) ⭐ 4,699 | 🐛 5 | 📅 2026-11-25 ([another](https://github.com/krzjoa/awesome-python-data-science) ⭐ 3,667 | 🐛 30 | 📅 2026-04-13)
-* [Awesome Data Visualization](https://github.com/javierluraschi/awesome-dataviz) ⭐ 4,475 | 🐛 6 | 🌐 JavaScript | 📅 2026-11-11
-* [Awesome Network Analysis](https://github.com/briatte/awesome-network-analysis) ⭐ 4,161 | 🐛 23 | 🌐 R | 📅 2026-08-20
-* [Awesome Notebooks](https://github.com/jupyter-naas/awesome-notebooks) ⭐ 3,020 | 🐛 116 | 🌐 Jupyter Notebook | 📅 2024-10-21
-* [Awesome MySQL](https://github.com/shlomi-noach/awesome-mysql) ⭐ 2,620 | 🐛 35 | 🌐 Python | 📅 2026-12-01
-* [Awesome Community Detection](https://github.com/benedekrozemberczki/awesome-community-detection) ⭐ 2,455 | 🐛 0 | 🌐 Python | 📅 2025-12-20
-* [Awesome Quarto](https://github.com/mcanouil/awesome-quarto) ⭐ 2,197 | 🐛 1 | 📅 2026-09-10
-* [Awesome Digital Humanities](https://github.com/dh-tech/awesome-digital-humanities) ⭐ 438 | 🐛 18 | 🌐 SCSS | 📅 2026-11-11
-* [Awesome Causality](https://github.com/napsternxg/awesome-causality) ⭐ 275 | 🐛 2 | 📅 2026-11-17
-* [Awesome Scholarly Data Analysis](https://github.com/napsternxg/awesome-scholarly-data-analysis) ⭐ 209 | 🐛 8 | 📅 2026-11-17
+* [Awesome Python](https://github.com/vinta/awesome-python) ⭐ 344,212 | 🐛 23 | 🌐 Python | 📅 2027-01-02 (other lists: [1](https://github.com/kirang89/pycrumbs) ⭐ 3,241 | 🐛 9 | 📅 2023-07-04, [2](https://github.com/svaksha/pythonidae) ⭐ 1,062 | 🐛 6 | 🌐 Julia | 📅 2023-07-04, [3](https://github.com/trekhleb/learn-python) ⭐ 18,843 | 🐛 45 | 🌐 Python | 📅 2026-04-06)
+* [Awesome Machine Learning](https://github.com/josephmisiti/awesome-machine-learning) ⭐ 75,063 | 🐛 26 | 🌐 Python | 📅 2026-12-29
+* [Awesome Data Science](https://github.com/academic/awesome-datascience) ⭐ 30,447 | 🐛 1 | 📅 2027-01-01
+* [Awesome Deep Learning](https://github.com/ChristosChristofidis/awesome-deep-learning) ⭐ 29,344 | 🐛 92 | 📅 2025-05-26
+* [Awesome NLP](https://github.com/keon/awesome-nlp) ⭐ 19,240 | 🐛 25 | 📅 2026-12-17 ([another one](https://github.com/edobashira/speech-language-processing) ⭐ 2,224 | 🐛 19 | 📅 2019-04-02)
+* [Awesome R](https://github.com/qinwf/awesome-R) ⭐ 6,552 | 🐛 34 | 🌐 R | 📅 2025-09-18
+* [Awesome Jupyter](https://github.com/markusschanta/awesome-jupyter) ⭐ 4,720 | 🐛 12 | 🌐 HTML | 📅 2027-01-02
+* [Awesome Data Science with Python](https://github.com/r0f1/datascience) ⭐ 4,709 | 🐛 5 | 📅 2026-12-28 ([another](https://github.com/krzjoa/awesome-python-data-science) ⭐ 3,680 | 🐛 49 | 📅 2026-12-17)
+* [Awesome Data Visualization](https://github.com/javierluraschi/awesome-dataviz) ⭐ 4,484 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-30
+* [Awesome Network Analysis](https://github.com/briatte/awesome-network-analysis) ⭐ 4,175 | 🐛 29 | 🌐 R | 📅 2026-08-20
+* [Awesome Notebooks](https://github.com/jupyter-naas/awesome-notebooks) ⭐ 3,025 | 🐛 115 | 🌐 Jupyter Notebook | 📅 2024-10-21
+* [Awesome MySQL](https://github.com/shlomi-noach/awesome-mysql) ⭐ 2,617 | 🐛 46 | 🌐 Python | 📅 2026-12-30
+* [Awesome Community Detection](https://github.com/benedekrozemberczki/awesome-community-detection) ⭐ 2,457 | 🐛 0 | 🌐 Python | 📅 2025-12-20
+* [Awesome Quarto](https://github.com/mcanouil/awesome-quarto) ⭐ 2,205 | 🐛 0 | 📅 2026-12-30
+* [Awesome Digital Humanities](https://github.com/dh-tech/awesome-digital-humanities) ⭐ 451 | 🐛 51 | 🌐 SCSS | 📅 2026-12-04
+* [Awesome Causality](https://github.com/napsternxg/awesome-causality) ⭐ 275 | 🐛 4 | 📅 2026-11-17
+* [Awesome Scholarly Data Analysis](https://github.com/napsternxg/awesome-scholarly-data-analysis) ⭐ 211 | 🐛 17 | 📅 2026-11-17
 * [Awesome Open Science](https://github.com/silky/awesome-open-science) ⚠️ Archived
-* [Awesome Research Software Registries](https://github.com/NLeSC/awesome-research-software-registries) ⭐ 97 | 🐛 18 | 📅 2026-03-25
+* [Awesome Research Software Registries](https://github.com/NLeSC/awesome-research-software-registries) ⭐ 98 | 🐛 18 | 📅 2026-03-25
 
 ***
 
@@ -465,4 +466,4 @@ Contributions welcome! Read the [contribution guidelines](contributing.md) first
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
